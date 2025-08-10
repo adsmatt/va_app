@@ -1,7 +1,7 @@
 Privacy Policy for VA_App
 Effective Date: 8/8/2025
 
-[Your App Name] (“we”, “our”, “us”) values your privacy and is committed to protecting your personal information.
+VA_App (“we”, “our”, “us”) values your privacy and is committed to protecting your personal information.
 This Privacy Policy explains how we collect, use, and protect information when you use our Facebook automation services.
 
 1. Information We Collect
@@ -52,6 +52,6 @@ Revoke our access through your Facebook settings.
 6. Contact Us
 If you have any questions about this Privacy Policy or your data:
 
-Email us at: [Your Contact Email]
+Email us at: ads.matt.mds@gmail.com
 
 By using our service, you agree to this Privacy Policy.
